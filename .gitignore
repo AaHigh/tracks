@@ -1,1 +1,20 @@
-*.zip,*.mp3,*.m4a
+# Audio
+*.m4a
+*.mp3
+*.wav
+*.flac
+*.aac
+
+# Archives / packages
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# Optional: ignore the specific named ones if you prefer precision over wildcards
+# CANAL THREE SEVEN FOUR POINT SEVEN.*
+# Shadow Math.*
+# Valley Smoke.*
+# soft nouns.*
